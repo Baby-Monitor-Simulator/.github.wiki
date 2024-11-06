@@ -1,1 +1,0 @@
-Here we will document the choices made for the project structure.
