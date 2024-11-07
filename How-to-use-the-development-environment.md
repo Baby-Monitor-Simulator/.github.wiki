@@ -16,7 +16,7 @@ Once initial setup through the bash script is complete, you can begin developing
 1. Navigate to the Project Directory:
    Open a terminal (PowerShell or Command Prompt) and navigate to the `microservices-dev` folder:
    
-   > cd C:\Users\<YourUsername>\Desktop\microservices-dev
+   > cd C:\Users\YourUserName\Desktop\microservices-dev
 
 2. Start the Docker Desktop application
 
